@@ -1,0 +1,11 @@
+debug/MapDialog.o
+debug/MapLoader.o
+debug/Menu.o
+debug/RectBoard.o
+debug/Splash.o
+debug/main.o
+debug/qrc_images.o
+debug/moc_MapDialog.o
+debug/moc_Menu.o
+debug/moc_RectBoard.o
+debug/moc_Splash.o

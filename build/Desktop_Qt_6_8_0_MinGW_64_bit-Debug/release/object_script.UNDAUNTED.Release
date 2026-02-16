@@ -1,0 +1,11 @@
+release/MapDialog.o
+release/MapLoader.o
+release/Menu.o
+release/RectBoard.o
+release/Splash.o
+release/main.o
+release/qrc_images.o
+release/moc_MapDialog.o
+release/moc_Menu.o
+release/moc_RectBoard.o
+release/moc_Splash.o
